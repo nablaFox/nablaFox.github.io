@@ -32,7 +32,15 @@
 			</a>
 		</div>
 
-		<span class="inline-flex min-h-11 items-center link-underline lg:min-h-0">LinkedIn</span>
+		<a
+			class="inline-flex min-h-11 items-center link-underline lg:min-h-0"
+			target="_blank"
+			rel="noopener noreferrer"
+			aria-label="LinkedIn profile (opens in a new tab)"
+			href="https://www.linkedin.com/in/anto-f"
+		>
+			LinkedIn
+		</a>
 
 		<a
 			href="https://github.com/nablaFox"
