@@ -1,15 +1,9 @@
-<script lang="ts">
-	import ProjectCard from './ProjectCard.svelte'
-
-	import { projects } from './projects'
-</script>
-
 <svelte:head>
 	<title>Antonio Farese</title>
 </svelte:head>
 
-<div class="lg:border-b">
-	{#each projects as project (project.name)}
-		<ProjectCard {...project} />
-	{/each}
-</div>
+<h2 class="sr-only">Antonio Farese</h2>
+
+<p class="p-5 text-sm text-muted lg:border-corner lg:border-b lg:px-8 lg:py-10">
+	Nothing published yet.
+</p>

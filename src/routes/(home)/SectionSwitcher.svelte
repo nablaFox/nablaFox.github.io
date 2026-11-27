@@ -5,8 +5,8 @@
 	const { class: classProp }: { class?: string } = $props()
 
 	const sections = [
-		{ route: '/(home)', label: '/projects' },
-		{ route: '/(home)/writing', label: '/writing' }
+		{ route: '/(home)', label: '/writing' },
+		{ route: '/(home)/projects', label: '/projects' }
 	] as const
 </script>
 
