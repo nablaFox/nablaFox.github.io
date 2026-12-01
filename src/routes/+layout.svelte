@@ -9,6 +9,7 @@
 <svelte:head>
 	<title>Antonio Farese</title>
 	<link rel="icon" href={favicon} />
+	<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml" />
 </svelte:head>
 
 {@render children()}

@@ -3,6 +3,7 @@
 
 	import { onMount } from 'svelte'
 	import { resolve } from '$app/paths'
+	import { page } from '$app/state'
 
 	let time = $state('')
 
@@ -29,7 +30,9 @@
 	<div class="flex gap-4 text-xs text-quiet">
 		<span class="flex items-center font-mono">© 2026</span>
 
-		<a class="link-underline" href={resolve('/(home)')}>RSS</a>
+		{#if page.route.id === '/(home)'}
+			<a class="link-underline" href={resolve('/(writing)/rss.xml')}>RSS</a>
+		{/if}
 
 		<span title="Somewhere in Italy" class="inline-flex items-center gap-2 font-mono">
 			<span class="sr-only">Local time in Italy:</span>

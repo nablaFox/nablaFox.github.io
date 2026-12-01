@@ -20,8 +20,10 @@
 		<div class="inline-flex items-center gap-2">
 			<a
 				href="mailto:hey@antof.me"
-				class="inline-flex min-h-11 items-center link-underline lg:min-h-0">hey@antof.me</a
+				class="inline-flex min-h-11 items-center link-underline lg:min-h-0"
 			>
+				hey@antof.me
+			</a>
 
 			<a
 				href={asset('publickey.txt')}
@@ -54,7 +56,7 @@
 	</div>
 
 	<p class="mt-3 text-sm text-muted lg:mt-6 lg:text-lg">
-		Hello world, I like math and making things with code;
+		Hello world! I like math and making things with code;
 	</p>
 
 	<div class="flex h-full items-center justify-between lg:flex-col lg:items-start">
